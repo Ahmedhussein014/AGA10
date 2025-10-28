@@ -1,0 +1,5 @@
+{
+  "name": "AGA10 Natural Gas Properties Calculator",
+  "description": "A comprehensive web application to calculate various properties of natural gas mixtures, such as speed of sound, density, and compressibility, based on the AGA10-2003 standard. Users can input gas composition, pressure, and temperature to get accurate results.",
+  "requestFramePermissions": []
+}
